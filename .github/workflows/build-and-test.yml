@@ -22,7 +22,7 @@ jobs:
           cache-dependency-path: src/Fable.Actor/Fable.Actor.fsproj
 
       - name: Setup declared Erlang/OTP and Rebar
-        uses: jdx/mise-action@v4
+        uses: jdx/mise-action@v5
 
       - name: Setup Python
         uses: actions/setup-python@v7
